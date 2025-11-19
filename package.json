@@ -1,0 +1,28 @@
+{
+  "name": "whatsapp-api-server",
+  "version": "1.0.0",
+  "description": "API para enviar mensajes de WhatsApp usando whatsapp-web.js",
+  "main": "api_server.js",
+  "scripts": {
+    "start": "node api_server.js",
+    "dev": "node api_server.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "api",
+    "bot",
+    "nodejs",
+    "express"
+  ],
+  "author": "Tu Nombre o el de tu Organización",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "p-queue": "^6.6.2",
+    "qrcode": "^1.5.4",
+    "whatsapp-web.js": "^1.33.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
